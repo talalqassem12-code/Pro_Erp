@@ -1,0 +1,2 @@
+- [x] تعديل مكون POSCartItem في POSCartSection.kt لدعم الإدخال المباشر للكمية عبر BasicTextField
+- [x] بناء المشروع والتحقق من سلامة الترجمة والتنفيذ عبر gradle_build بنجاح
